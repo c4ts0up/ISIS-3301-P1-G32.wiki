@@ -53,3 +53,9 @@ extrajeron las gráficas utilizadas en el documento. Asimismo, se cuenta
 con funciones adicionales de limpieza y preparación de datos que, dado
 su bajo rendimiento en las pruebas, fueron descartadas (explicación en
 el documento de entrega).
+
+## Links importantes
+[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/a_baccap_uniandes_edu_co/EUh64w3vcGdJuUy5PdWjQg0B1HcYNKD5f4HhFcsBq9BycQ?e=LWekjr)
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_baccap_uniandes_edu_co/ERwBTG6d9kdCi97N7h5DGhoBHYBi4TKbaubP8G5m607xWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kFZG09)
+[Datos pre procesados](https://uniandes-my.sharepoint.com/:v:/g/personal/a_baccap_uniandes_edu_co/ERwBTG6d9kdCi97N7h5DGhoBHYBi4TKbaubP8G5m607xWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kFZG09)
+[Datos de prueba compartidos](https://uniandes-my.sharepoint.com/:v:/g/personal/a_baccap_uniandes_edu_co/ERwBTG6d9kdCi97N7h5DGhoBHYBi4TKbaubP8G5m607xWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kFZG09)
