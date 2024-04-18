@@ -54,6 +54,8 @@ con funciones adicionales de limpieza y preparación de datos que, dado
 su bajo rendimiento en las pruebas, fueron descartadas (explicación en
 el documento de entrega).
 
+La rama `fix/push-correction` arregla el problema de visualización con el notebook si no se puede ver en el commit final.
+
 ## Links importantes
 * [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/a_baccap_uniandes_edu_co/EUh64w3vcGdJuUy5PdWjQg0B1HcYNKD5f4HhFcsBq9BycQ?e=LWekjr)
 * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_baccap_uniandes_edu_co/ERwBTG6d9kdCi97N7h5DGhoBHYBi4TKbaubP8G5m607xWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kFZG09)
